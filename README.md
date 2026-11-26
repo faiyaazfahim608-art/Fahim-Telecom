@@ -1,4 +1,94 @@
-
+<!DOCTYPE html><html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FN Telecom</title><style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f0f4fa;
+}
+header{
+background:#0757c8;
+color:white;
+text-align:center;
+padding:25px 10px;
+}
+header h1{margin:0;font-size:28px}
+header p{margin-bottom:0}
+.container{padding:16px}
+.welcome{
+background:white;
+padding:22px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 3px 10px #ddd;
+}
+.welcome h2{color:#0757c8}
+.title{
+font-size:19px;
+font-weight:bold;
+margin:25px 0 14px;
+}
+.services{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:14px;
+}
+.item{
+background:white;
+border-radius:15px;
+padding:23px 8px;
+text-align:center;
+box-shadow:0 3px 10px #ddd;
+cursor:pointer;
+}
+.item:active{transform:scale(.97)}
+.logo{font-size:38px;margin-bottom:10px}
+.item strong{font-size:17px}
+footer{
+background:#0757c8;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:25px;
+}
+</style></head><body><header>
+<h1>FN Telecom</h1>
+<p>আপনার বিশ্বস্ত টেলিকম সেবা</p>
+</header><div class="container"><div class="welcome">
+<h2>স্বাগতম FN Telecom-এ</h2>
+<p>সহজেই নিন আপনার পছন্দের টেলিকম সেবা</p>
+</div><div class="title">💳 মোবাইল ব্যাংকিং</div><div class="services"><div class="item" onclick="openService('বিকাশ')">
+<div class="logo">💗</div>
+<strong>বিকাশ</strong>
+</div><div class="item" onclick="openService('নগদ')">
+<div class="logo">🟠</div>
+<strong>নগদ</strong>
+</div><div class="item" onclick="openService('রকেট')">
+<div class="logo">🚀</div>
+<strong>রকেট</strong>
+</div></div><div class="title">📱 অন্যান্য সার্ভিস</div><div class="services"><div class="item" onclick="openService('ইন্টারনেট প্যাকেজ')">
+<div class="logo">🌐</div>
+<strong>ইন্টারনেট প্যাকেজ</strong>
+</div><div class="item" onclick="openService('মোবাইল রিচার্জ')">
+<div class="logo">📞</div>
+<strong>মোবাইল রিচার্জ</strong>
+</div><div class="item" onclick="openService('কাস্টমার সাপোর্ট')">
+<div class="logo">🎧</div>
+<strong>কাস্টমার সাপোর্ট</strong>
+</div></div>
+</div><footer>
+<h3>FN Telecom</h3>
+<p>যোগাযোগ: 01640592773</p>
+<p>© 2026 All Rights Reserved</p>
+</footer><script>
+function openService(name){
+alert(name+" নির্বাচন করেছেন। এই সার্ভিসের বিস্তারিত কাজ পরবর্তী ধাপে যুক্ত হবে।");
+}
+</script></body>
+</html>
 <!DOCTYPE html><html lang="bn">
 <head>
 <meta charset="UTF-8">
