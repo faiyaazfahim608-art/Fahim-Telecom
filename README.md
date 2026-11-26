@@ -1,121 +1,101 @@
 # Fahim-Telecom
-Fahim Telecom
-<!DOCTYPE html>
-<html lang="bn">
+
+<!DOCTYPE html><html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FN Telecom</title>
-
-<style>
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f1f5f9;
+<title>FN Telecom</title><style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f1f5f9;
 }
-header {
-    background: #0757c8;
-    color: white;
-    padding: 22px;
-    text-align: center;
+header{
+background:#0757c8;
+color:white;
+text-align:center;
+padding:22px;
 }
-.container {
-    padding: 15px;
+header h1{margin:0}
+.container{padding:15px}
+.welcome{
+background:white;
+padding:22px;
+border-radius:15px;
+text-align:center;
+margin-bottom:20px;
 }
-.balance {
-    background: white;
-    padding: 20px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 2px 8px #ddd;
+h3{color:#0757c8}
+.title{
+font-size:19px;
+font-weight:bold;
+margin:20px 0 12px;
 }
-.balance h2 {
-    color: #0757c8;
+.services{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:13px;
 }
-.title {
-    font-weight: bold;
-    margin-top: 25px;
+.item{
+background:white;
+border-radius:15px;
+padding:22px 10px;
+text-align:center;
+box-shadow:0 3px 8px #ddd;
+cursor:pointer;
 }
-.services {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+.logo{
+font-size:35px;
+margin-bottom:8px;
 }
-.item {
-    background: white;
-    padding: 22px 10px;
-    text-align: center;
-    border-radius: 12px;
-    font-size: 17px;
-    box-shadow: 0 2px 7px #ddd;
-    cursor: pointer;
+.item strong{font-size:17px}
+.item:active{background:#dbeafe}
+button{
+border:0;
+background:#0757c8;
+color:white;
+padding:12px 20px;
+border-radius:8px;
+font-size:16px;
 }
-.item:active {
-    background: #dbeafe;
+footer{
+text-align:center;
+padding:20px;
+color:#666;
 }
-footer {
-    text-align: center;
-    padding: 20px;
-    color: #666;
+</style></head><body><header>
+<h1>FN Telecom</h1>
+<p>আপনার বিশ্বস্ত টেলিকম সেবা</p>
+</header><div class="container"><div class="welcome">
+<h2>স্বাগতম FN Telecom-এ</h2>
+<p>আপনার সকল টেলিকম সেবা এখন এক জায়গায়</p>
+</div><div class="title">💳 মোবাইল ব্যাংকিং</div><div class="services"><div class="item" onclick="service('বিকাশ')">
+<div class="logo">💗</div>
+<strong>বিকাশ</strong>
+</div><div class="item" onclick="service('নগদ')">
+<div class="logo">🟠</div>
+<strong>নগদ</strong>
+</div><div class="item" onclick="service('রকেট')">
+<div class="logo">🚀</div>
+<strong>রকেট</strong>
+</div><div class="item" onclick="service('ইন্টারনেট প্যাকেজ')">
+<div class="logo">🌐</div>
+<strong>ইন্টারনেট প্যাকেজ</strong>
+</div><div class="item" onclick="service('মোবাইল রিচার্জ')">
+<div class="logo">📱</div>
+<strong>মোবাইল রিচার্জ</strong>
+</div><div class="item" onclick="service('কাস্টমার সাপোর্ট')">
+<div class="logo">🎧</div>
+<strong>কাস্টমার সাপোর্ট</strong>
+</div></div>
+</div><footer>
+<p><b>FN Telecom</b></p>
+<p>যোগাযোগ: 01640592773</p>
+<p>© 2026 All Rights Reserved</p>
+</footer><script>
+function service(name){
+alert(name+" সার্ভিসটি নির্বাচন করেছেন। বিস্তারিত তথ্য শীঘ্রই যুক্ত হবে।");
 }
-</style>
-</head>
-
-<body>
-
-<header>
-    <h1>FN Telecom</h1>
-    <p>আপনার বিশ্বস্ত টেলিকম সেবা</p>
-</header>
-
-<div class="container">
-
-<div class="balance">
-    <h3>স্বাগতম FN Telecom-এ</h3>
-    <h2>আপনার সেবার জন্য প্রস্তুত</h2>
-</div>
-
-<p class="title">📱 আমাদের সার্ভিস</p>
-
-<div class="services">
-
-<div class="item" onclick="service('বিকাশ')">
-💳<br>বিকাশ
-</div>
-
-<div class="item" onclick="service('নগদ')">
-💰<br>নগদ
-</div>
-
-<div class="item" onclick="service('রকেট')">
-🚀<br>রকেট
-</div>
-
-<div class="item" onclick="service('ইন্টারনেট')">
-🌐<br>ইন্টারনেট
-</div>
-
-<div class="item" onclick="service('মোবাইল রিচার্জ')">
-📞<br>মোবাইল রিচার্জ
-</div>
-
-<div class="item" onclick="service('কাস্টমার সাপোর্ট')">
-🎧<br>কাস্টমার সাপোর্ট
-</div>
-
-</div>
-</div>
-
-<footer>
-    <p>FN Telecom © 2026</p>
-    <p>সকল স্বত্ব সংরক্ষিত</p>
-</footer>
-
-<script>
-function service(name) {
-    alert(name + ' সার্ভিসটি শীঘ্রই চালু হবে।');
-}
-</script>
-
-</body>
+</script></body>
 </html>
